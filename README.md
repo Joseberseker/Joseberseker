@@ -68,7 +68,7 @@ En el trabajo manejo WhatsApp Business API, webhooks e IA conversacional (LLM/RA
 
 ### 💬 [Asistente Virtual por WhatsApp — registro y recordatorios](https://github.com/Joseberseker/whatsapp-asistente-ia)
 
-<a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="https://raw.githubusercontent.com/Joseberseker/whatsapp-asistente-ia/main/docs/img/dashboard.png" alt="Dashboard del asistente de WhatsApp: conversaciones, mensajes por día y recordatorios" style="max-width: 100%; width: 640px;"/></a>
+<a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="https://raw.githubusercontent.com/Joseberseker/whatsapp-asistente-ia/main/docs/img/demo-registro-1.webp" alt="Registro: autorización de datos con botones" width="200"/> <img src="https://raw.githubusercontent.com/Joseberseker/whatsapp-asistente-ia/main/docs/img/demo-registro-3.webp" alt="Confirmación de datos con botones" width="200"/> <img src="https://raw.githubusercontent.com/Joseberseker/whatsapp-asistente-ia/main/docs/img/demo-registro-4.webp" alt="Recordatorio en lenguaje natural que llega a la hora" width="200"/></a>
 
 Asistente sobre la **WhatsApp Cloud API oficial de Meta**, funcionando con un número real. Registra a cada cliente con **botones y listas interactivas**: autorización de datos (Ley 1581), documento, nombre y correo. Después crea **recordatorios en lenguaje natural** ("recuérdame en 10 minutos…") que llegan a la hora exacta, con plantilla aprobada fuera de la ventana de 24 h. Es una **plataforma multinegocio**: cada negocio tiene su número, su personalidad y sus módulos. Stack: Python, FastAPI, Gemini con function calling y Supabase/PostgreSQL, con CI en GitHub Actions.
 
