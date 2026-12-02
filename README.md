@@ -66,6 +66,14 @@ En el trabajo manejo WhatsApp Business API, webhooks e IA conversacional (LLM/RA
 
 ## 📌 Proyectos Destacados
 
+### 💬 [Asistente Virtual por WhatsApp — registro y recordatorios](https://github.com/Joseberseker/whatsapp-asistente-ia)
+
+<a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="https://raw.githubusercontent.com/Joseberseker/whatsapp-asistente-ia/main/docs/img/dashboard.png" alt="Dashboard del asistente de WhatsApp: conversaciones, mensajes por día y recordatorios" style="max-width: 100%; width: 640px;"/></a>
+
+Asistente sobre la **WhatsApp Cloud API oficial de Meta**, funcionando con un número real. Registra a cada cliente con **botones y listas interactivas**: autorización de datos (Ley 1581), documento, nombre y correo. Después crea **recordatorios en lenguaje natural** ("recuérdame en 10 minutos…") que llegan a la hora exacta, con plantilla aprobada fuera de la ventana de 24 h. Es una **plataforma multinegocio**: cada negocio tiene su número, su personalidad y sus módulos. Stack: Python, FastAPI, Gemini con function calling y Supabase/PostgreSQL, con CI en GitHub Actions.
+
+Cada funcionalidad nueva del asistente (citas para una barbería, tienda con pagos simulados y más) se irá sumando como demo propia.
+
 ### 🎥 [Grabador de Pantalla con IA](https://github.com/Joseberseker/grabador-ia)
 
 <a href="https://github.com/Joseberseker/grabador-ia"><img src="https://raw.githubusercontent.com/Joseberseker/grabador-ia/main/docs/screenshots/07-biblioteca.png" alt="Biblioteca de grabaciones — Grabador de Pantalla con IA" style="max-width: 100%; width: 640px;"/></a>
