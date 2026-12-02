@@ -76,11 +76,15 @@ Cada funcionalidad nueva del asistente (citas para una barbería, tienda con pag
 
 ### 🎥 [Grabador de Pantalla con IA](https://github.com/Joseberseker/grabador-ia)
 
-<a href="https://github.com/Joseberseker/grabador-ia"><img src="https://raw.githubusercontent.com/Joseberseker/grabador-ia/main/docs/screenshots/07-biblioteca.png" alt="Biblioteca de grabaciones — Grabador de Pantalla con IA" style="max-width: 100%; width: 640px;"/></a>
+<a href="https://github.com/Joseberseker/grabador-ia"><img src="img/grabador-ia-transcripcion.webp" alt="Grabación con su transcripción local con marcas de tiempo" width="640"/></a>
+
+<a href="https://github.com/Joseberseker/grabador-ia"><img src="img/grabador-ia-configuracion.jpg" alt="Configuración: micrófono, audio, resolución, FPS y formato" width="230"/> <img src="img/grabador-ia-finalizado.png" alt="Grabación finalizada y convertida a MP4" width="300"/></a>
 
 Extensión de Chrome (Manifest V3) que graba pantalla, pestaña o ventana, convierte a **MP4 (H.264 + AAC)** en el propio equipo y transcribe el audio con **Whisper local**. 100% local: sin backend, sin subir vídeo ni audio.
 
 ### 🤖 [Asistente FAQ con RAG — Telegram + Widget Web](https://github.com/Joseberseker/rag-faq-telegram)
+
+<a href="https://github.com/Joseberseker/rag-faq-telegram"><img src="img/rag-faq-telegram-envios.webp" alt="Bot de Telegram: costo y tiempo de envío con fuente" width="200"/> <img src="img/rag-faq-telegram-devoluciones.webp" alt="Bot de Telegram: política de devoluciones con fuente" width="200"/> <img src="img/rag-faq-telegram-retraso.webp" alt="Bot de Telegram: pedido retrasado" width="200"/></a>
 
 <a href="https://github.com/Joseberseker/rag-faq-telegram"><img src="https://raw.githubusercontent.com/Joseberseker/rag-faq-telegram/main/docs/screenshots/03-conversacion.png" alt="Conversación en el widget — Asistente FAQ con RAG" style="max-width: 100%; width: 640px;"/></a>
 
