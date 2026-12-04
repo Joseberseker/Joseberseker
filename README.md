@@ -74,6 +74,8 @@ Asistente sobre la **WhatsApp Cloud API oficial de Meta**, funcionando con un n�
 
 Cada funcionalidad nueva del asistente (citas para una barbería, tienda con pagos simulados y más) se irá sumando como demo propia.
 
+🎥 [Ver el video de la demo](https://youtube.com/shorts/MnlCXd3MUSQ)
+
 ### 💈 [Asistente Virtual por WhatsApp — agenda de citas para una barbería](https://github.com/Joseberseker/whatsapp-asistente-ia)
 
 <a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="img/asistente-whatsapp-barberia.png" alt="El cliente elige sede y hora libre, confirma la cita y consulta sus citas con botones y listas de WhatsApp" width="640"/></a>
@@ -105,6 +107,8 @@ Extensión de Chrome (Manifest V3) que graba pantalla, pestaña o ventana, convi
 <a href="https://github.com/Joseberseker/rag-faq-telegram"><img src="https://raw.githubusercontent.com/Joseberseker/rag-faq-telegram/main/docs/screenshots/03-conversacion.png" alt="Conversación en el widget — Asistente FAQ con RAG" style="max-width: 100%; width: 640px;"/></a>
 
 Asistente de soporte con **RAG 100% local** (Ollama + Chroma, sin APIs pagas) para un e-commerce: responde por **Telegram** y por un **widget de chat embebible**, citando siempre la fuente de la respuesta. Guardrail anti-alucinación de dos capas y memoria de conversación persistente.
+
+🎥 [Ver el video de la demo](https://youtube.com/shorts/ZvT97UK4b9k)
 
 ### 🔴 [Marte en el navegador — Rover Perseverance](https://github.com/Joseberseker/perseverancia)
 
