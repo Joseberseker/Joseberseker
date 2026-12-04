@@ -92,6 +92,8 @@ El cliente agenda **tocando opciones**: sede con botones, servicio con precio, d
 
 Cuando el cliente pide un asesor, o algo que el bot no resuelve, la **IA hace el traspaso** (function calling con la tool `solicitar_humano`) y **deja de responder**. Una persona sigue la conversación desde un **panel web en React**, en el mismo chat de WhatsApp, y después **se la devuelve al bot**. El panel respeta la ventana de 24 h de Meta y la IA ve lo que dijo el asesor cuando retoma. Probado con número real.
 
+🎥 [Ver el video de la demo](https://youtube.com/shorts/hGasUR9B_LQ)
+
 ### 🎥 [Grabador de Pantalla con IA](https://github.com/Joseberseker/grabador-ia)
 
 <a href="https://github.com/Joseberseker/grabador-ia"><img src="img/grabador-ia-transcripcion.webp" alt="Grabación con su transcripción local con marcas de tiempo" width="640"/></a>
