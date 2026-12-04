@@ -76,9 +76,11 @@ Cada funcionalidad nueva del asistente (citas para una barbería, tienda con pag
 
 ### 💈 [Asistente Virtual por WhatsApp — agenda de citas para una barbería](https://github.com/Joseberseker/whatsapp-asistente-ia)
 
-<a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="img/asistente-whatsapp-barberia.png" alt="El cliente elige sede, servicio y hora libre con botones y listas de WhatsApp" width="640"/></a>
+<a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="img/asistente-whatsapp-barberia.png" alt="El cliente elige sede y hora libre, confirma la cita y consulta sus citas con botones y listas de WhatsApp" width="640"/></a>
 
 El cliente agenda **tocando opciones**: sede con botones, servicio con precio, día y **hora libre por barbero** en listas nativas de WhatsApp. La disponibilidad se calcula en código (no la inventa la IA), la base de datos **impide dobles reservas** y cada cita envía **recordatorios 24 h y 1 h antes**. Corre sobre la misma plataforma multinegocio, en otro número.
+
+🎥 [Ver el video de la demo](https://youtube.com/shorts/dWz-LcqPYKk)
 
 ### 🤝 [Asistente Virtual por WhatsApp — atención híbrida (IA + asesor humano)](https://github.com/Joseberseker/whatsapp-asistente-ia)
 
