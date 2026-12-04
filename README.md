@@ -74,6 +74,16 @@ Asistente sobre la **WhatsApp Cloud API oficial de Meta**, funcionando con un n�
 
 Cada funcionalidad nueva del asistente (citas para una barbería, tienda con pagos simulados y más) se irá sumando como demo propia.
 
+🎥 [Ver el video de la demo](https://youtube.com/shorts/MnlCXd3MUSQ)
+
+### 💈 [Asistente Virtual por WhatsApp — agenda de citas para una barbería](https://github.com/Joseberseker/whatsapp-asistente-ia)
+
+<a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="img/asistente-whatsapp-barberia.png" alt="El cliente elige sede y hora libre, confirma la cita y consulta sus citas con botones y listas de WhatsApp" width="640"/></a>
+
+El cliente agenda **tocando opciones**: sede con botones, servicio con precio, día y **hora libre por barbero** en listas nativas de WhatsApp. La disponibilidad se calcula en código (no la inventa la IA), la base de datos **impide dobles reservas** y cada cita envía **recordatorios 24 h y 1 h antes**. Corre sobre la misma plataforma multinegocio, en otro número.
+
+🎥 [Ver el video de la demo](https://youtube.com/shorts/dWz-LcqPYKk)
+
 ### 🤝 [Asistente Virtual por WhatsApp — atención híbrida (IA + asesor humano)](https://github.com/Joseberseker/whatsapp-asistente-ia)
 
 <a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="img/asistente-whatsapp-traspaso-1.webp" alt="El cliente pide un asesor y la IA hace el traspaso" width="200"/> <img src="img/asistente-whatsapp-traspaso-2.webp" alt="El asesor humano continúa la conversación" width="200"/></a>
@@ -81,6 +91,8 @@ Cada funcionalidad nueva del asistente (citas para una barbería, tienda con pag
 <a href="https://github.com/Joseberseker/whatsapp-asistente-ia"><img src="img/asistente-whatsapp-traspaso-dashboard.png" alt="Panel del operador: chat en modo Humano" width="640"/></a>
 
 Cuando el cliente pide un asesor, o algo que el bot no resuelve, la **IA hace el traspaso** (function calling con la tool `solicitar_humano`) y **deja de responder**. Una persona sigue la conversación desde un **panel web en React**, en el mismo chat de WhatsApp, y después **se la devuelve al bot**. El panel respeta la ventana de 24 h de Meta y la IA ve lo que dijo el asesor cuando retoma. Probado con número real.
+
+🎥 Videos de la demo: [en WhatsApp](https://youtube.com/shorts/hGasUR9B_LQ) · [en el panel del asesor](https://youtu.be/3B5ESAFRhuQ)
 
 ### 🎥 [Grabador de Pantalla con IA](https://github.com/Joseberseker/grabador-ia)
 
@@ -97,6 +109,8 @@ Extensión de Chrome (Manifest V3) que graba pantalla, pestaña o ventana, convi
 <a href="https://github.com/Joseberseker/rag-faq-telegram"><img src="https://raw.githubusercontent.com/Joseberseker/rag-faq-telegram/main/docs/screenshots/03-conversacion.png" alt="Conversación en el widget — Asistente FAQ con RAG" style="max-width: 100%; width: 640px;"/></a>
 
 Asistente de soporte con **RAG 100% local** (Ollama + Chroma, sin APIs pagas) para un e-commerce: responde por **Telegram** y por un **widget de chat embebible**, citando siempre la fuente de la respuesta. Guardrail anti-alucinación de dos capas y memoria de conversación persistente.
+
+🎥 [Ver el video de la demo](https://youtube.com/shorts/ZvT97UK4b9k)
 
 ### 🔴 [Marte en el navegador — Rover Perseverance](https://github.com/Joseberseker/perseverancia)
 
